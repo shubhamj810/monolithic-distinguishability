@@ -15,7 +15,7 @@
 #
 # The raw data behind each figure is written to `data/` as CSV.
 #
-# Run as a script (`python figures.py`, add `--quick` for coarse grids) or cell by cell as a
+# Run as a script (`python simulations.py`, add `--quick` for coarse grids) or cell by cell as a
 # notebook. All quantities are in units of the decay rate: times in 1/gamma, Delta in gamma.
 
 # %%

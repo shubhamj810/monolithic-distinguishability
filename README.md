@@ -3,7 +3,7 @@
 Code and data for the paper by Shubham P. Jain, Eric R. Hudson, Wesley C. Campbell,
 Alexey V. Gorshkov and Victor V. Albert.
 
-`figures.py` regenerates every data figure in the Letter and its Supplemental Material, writes
+`simulations.py` regenerates every data figure in the Letter and its Supplemental Material, writes
 the numbers behind each one to `data/`, and prints the values quoted in the text next to the
 values it computes.
 
@@ -23,8 +23,8 @@ of J (the robustness check in the Letter).
 ```
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python figures.py            # full grids, a few minutes on a laptop
-.venv/bin/python figures.py --quick    # coarse grids, under a minute
+.venv/bin/python simulations.py            # full grids, a few minutes on a laptop
+.venv/bin/python simulations.py --quick    # coarse grids, under a minute
 ```
 
 `--workers N` sets the number of processes for the checking-time sweeps (default: all cores),
@@ -49,7 +49,7 @@ transpose-channel (Petz) recovery fidelity, computed as in G. Zheng et al., Phys
 F₀ = 0.9999, found by bisection.
 
 The four codes (minimal, detection, Aydin–Barg and Æ) are defined in the End Matter of the
-Letter and in the `CODES` table of `figures.py`.
+Letter and in the `CODES` table of `simulations.py`.
 
 ## Citation
 
